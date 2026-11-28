@@ -10,7 +10,7 @@
 <img src="https://file.garden/an64hms_LR8WfCYE/IMG_5545.png" alt="byebye!" width="290" height="auto" align="left" />
 
 <p align="center">
-$\color{00ABA1}\normalsize{\texttt{" le travail le travail ! libère l'homme ! "}}$ <br>
+$\color{89012A}\normalsize{\texttt{" le travail le travail ! libère l'homme ! "}}$ <br>
 
 </p>
 
