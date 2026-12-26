@@ -1,7 +1,7 @@
 <!--- stop forking my readme oh my days </!--->
 
 <p align="center">
-  <img src="https://file.garden/an64hms_LR8WfCYE/IMG_5543.png"style="width: auto; height: auto;" />
+  <img src="https://file.garden/an64hms_LR8WfCYE/IMG_6282.png"style="width: auto; height: auto;" />
   
 <p align="center">
 <image src="https://file.garden/an64hms_LR8WfCYE/IMG_5550.png"> <img src="https://hits.sh/github.com/haidaware/hits.svg?label=routes&extraCount=12240&style=for-the-badge&color=C50121&labelColor=C50121"> <img alt="GitHub followers" src="https://img.shields.io/github/followers/denguemon?style=for-the-badge&label=clans&labelColor=CBC6B6&color=CBC6B6"> <image src="https://file.garden/an64hms_LR8WfCYE/IMG_5548.png">
@@ -78,4 +78,4 @@ $\color{CBC6B6}\normalsize{\texttt{" feel me before they kill me . "}}$ <br>
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
   
 <p align="center">
-  <img src="https://file.garden/an64hms_LR8WfCYE/IMG_5544.png"style="width: auto; height: auto;" />
+  <img src="https://file.garden/an64hms_LR8WfCYE/IMG_6283.png"style="width: auto; height: auto;" />
