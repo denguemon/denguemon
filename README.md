@@ -7,7 +7,7 @@
 <image src="https://file.garden/an64hms_LR8WfCYE/IMG_5550.png"> <img src="https://hits.sh/github.com/haidaware/hits.svg?label=routes&extraCount=12240&style=for-the-badge&color=C50121&labelColor=C50121"> <img alt="GitHub followers" src="https://img.shields.io/github/followers/denguemon?style=for-the-badge&label=clans&labelColor=CBC6B6&color=CBC6B6"> <image src="https://file.garden/an64hms_LR8WfCYE/IMG_5548.png">
 
 
-<img src="https://file.garden/an64hms_LR8WfCYE/IMG_6257.png" alt="byebye!" width="290" height="auto" align="left" />
+<img src="https://file.garden/an64hms_LR8WfCYE/IMG_6275.png" alt="byebye!" width="290" height="auto" align="left" />
 
 <p align="center">
 $\color{CBC6B6}\normalsize{\texttt{" feel me before they kill me . "}}$ <br>
